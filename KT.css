@@ -1,0 +1,52 @@
+header
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 100px;
+    gap: 20px;
+}
+.Cap
+{
+    display: flex; 
+    gap: 20px;
+    flex:1;
+    
+    
+    
+    
+}
+body{
+    background-color: azure;
+    padding-left: 120px;
+    padding-right: 120px;
+}
+.Glavnaya
+{
+    display: flex;
+    gap: 30px;
+}
+.product-image
+{
+    flex: 1;
+    width: 35%;
+    height: 450px; 
+    background: linear-gradient(135deg, #a8e6cf, #dcedc1);
+    border-radius: 12px;
+    
+    
+    
+}
+.product-text
+{
+    flex: 1;
+    padding-left: 50px; 
+    width: 35%;
+    height: 450px; 
+    border:2px solid gray ;
+    border-radius: 12px;
+
+}
+
+
+

@@ -1,0 +1,111 @@
+header
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 80px;
+    
+}
+body
+{
+    background-color: azure;
+    padding-left: 120px;
+    padding-right: 120px;
+}
+.First-R
+{
+    display: flex;
+    gap: 20px;
+    line-height: 25px;
+}
+.First-C2
+{   
+     flex: 3.5;
+    width: 22%;
+    height: 200px; 
+    background: rgb(159, 159, 159);
+    border-radius: 12px;
+    opacity: 0.9;
+}
+.First-C1
+{
+    flex: 4;
+    width: 22%;
+    height: 230px; 
+    background: linear-gradient(135deg, rgba(67, 214, 216, 0.668), #e45656bd);
+    border-radius: 12px;
+}
+.First-R1
+{
+    display: flex;
+    gap: 20px;
+    padding-top: 20px;
+    line-height: 25px;
+}
+.First-C21
+{   
+     flex: 5;
+    width: 22%;
+    height: 200px; 
+    background: rgb(159, 159, 159);
+    border-radius: 12px;
+}
+.First-C11
+{
+    flex: 4;
+    width: 22%;
+    height: 230px; 
+    background: linear-gradient(135deg, rgba(67, 214, 216, 0.668), #e45656bd);
+    border-radius: 12px;
+}
+.First-R2
+{
+    display: flex;
+    gap: 20px;
+    padding-top: 20px;
+    line-height: 25px;
+
+}
+.First-C22
+{   
+     flex: 5;
+    width: 22%;
+    height: 200px; 
+    background: rgb(159, 159, 159);
+    border-radius: 12px;
+}
+.First-C12
+{
+    flex: 4;
+    width: 22%;
+    height: 230px; 
+    background: linear-gradient(135deg, rgba(67, 214, 216, 0.668), #e45656bd);
+    border-radius: 12px;
+}
+.Step-G
+{
+    display: flex;
+    padding-top: 20px;
+    gap: 10px;
+    height: 80px;
+    line-height: 3px;
+}
+.Step-1
+{
+    flex: 1;
+    border: 3px solid rgba(230, 225, 225, 0.522);
+    border-radius: 12px;
+}
+.Step-2
+{
+    flex: 1;
+    border: 3px solid rgba(230, 225, 225, 0.522);
+    border-radius: 12px;
+}
+.Step-3
+{
+    flex: 1;
+    border: 3px solid rgba(230, 225, 225, 0.522);
+    border-radius: 12px;
+}
+
